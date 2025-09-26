@@ -1,0 +1,147 @@
+
+body {
+    font-family: 'Sawarabi Mincho', 'Hiragino Mincho ProN', 'serif';
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background-color: #F8F8F8; /* 全体の背景色を落ち着いたオフホワイトに */
+    color: #333333;
+    line-height: 1.6; /* 行間を広げて読みやすくする */
+}
+
+h1, h2, h3, h4 {
+    color: #2C3E50; /* 深い紺色や墨色に近い色 */
+}
+
+/*==================================
+  ヘッダーと概要セクション
+  ==================================*/
+h1 {
+    border-bottom: 2px solid #A8A8A8; /* 線の色を柔らかく */
+    padding-bottom: 10px;
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: normal; /* 太字にしない */
+}
+
+.price-overview {
+    background-color: #EFEBE9; /* 和紙のようなベージュ系 */
+    padding: 20px 25px;
+    margin-bottom: 50px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    color: #555555;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.price-overview h3 {
+    border: none;
+    font-size: 1.3rem;
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+/*==================================
+  メニューセクション
+  ==================================*/
+.menu h3 {
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #dcdcdc;
+    padding-bottom: 15px;
+}
+
+/*==================================
+  メニュー項目 (グリッドレイアウト)
+  ==================================*/
+#featured-menu-container {
+    display: grid; /* グリッドレイアウトを有効にする */
+    grid-template-columns: repeat(3, 1fr); /* 4列均等に配置 */
+    gap: 20px; /* メニュー項目間の間隔 */
+    justify-content: center; /* 中央寄せ */
+    max-width: 1200px; /* 全体の幅を調整 */
+    margin: 40px auto;
+}
+
+.menu-item {
+    border: 1px solid #E0E0E0; /* 全体に枠線を追加 */
+    border-radius: 8px; /* 角を丸く */
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column; /* 画像とテキストを縦に並べる */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* 影で立体感を出す */
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+/* 料理画像のスタイル */
+.menu-item img {
+    width: 100%; /* 親要素の幅いっぱいに広げる */
+    height: 150px; /* 画像の高さを固定 */
+    object-fit: cover; /* 画像が歪まないようにトリミング */
+    border-radius: 8px;
+    margin-bottom: 10px;
+    flex-shrink: 0;
+}
+
+/* メニュー情報（名前、説明、価格）のコンテナ */
+.menu-info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 料理名 */
+.menu-info h4 {
+    font-size: 1.3em;
+    margin: 0 0 5px 0;
+    font-weight: normal; /* 太字を解除 */
+}
+
+/* 料理の説明文 */
+.menu-info .description {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: #555555;
+    margin: 5px 0;
+}
+
+/* 価格 */
+.menu-info .price {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #8B4513;
+    margin-top: 10px;
+}
+
+/*==================================
+  フッター
+  ==================================*/
+footer {
+    margin-top: 60px;
+    text-align: center;
+}
+
+footer a {
+    text-decoration: none;
+    color: #4A4A4A;
+    font-weight: normal;
+    font-size: 1.1rem;
+    padding: 10px 20px;
+    border: 1px solid #A8A8A8;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+footer a:hover {
+    text-decoration: none;
+    color: #2C3E50;
+    background-color: #EFEBE9;
+    border-color: #2C3E50;
+}
